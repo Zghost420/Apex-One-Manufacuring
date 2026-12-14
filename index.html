@@ -93,7 +93,7 @@ footer{border-top:1px solid var(--line-soft);padding:40px 0 48px}.foot-grid{disp
 
 <section class="view" id="view-capability"><div class="wrap">
   <div class="page-head" style="padding-bottom:24px"><a class="crumb" href="#/capabilities">← All Capabilities</a><p class="kicker" id="capKicker">Capability</p><h1 id="capTitle">—</h1><p id="capIntro">—</p></div>
-  <figure class="detail-hero"><img id="capImg" src="assets/parts_bench.webp" alt="Capability image" /></figure>
+  <figure class="detail-hero"><img id="capImg" src="assets/cap_engine.webp" alt="Capability image" /></figure>
   <div class="detail-grid"><div><h2>How We Handle It</h2><p class="lede" id="capLede">—</p><ul class="detail-list" id="capList"></ul></div>
   <aside class="spec-card"><h3>At a Glance</h3><div id="capSpecs"></div><a class="btn btn-amber" href="#/quote">Start This Job</a></aside></div>
 </div></section>
@@ -105,7 +105,7 @@ footer{border-top:1px solid var(--line-soft);padding:40px 0 48px}.foot-grid{disp
 
 <section class="view" id="view-piece"><div class="wrap">
   <div class="page-head" style="padding-bottom:24px"><a class="crumb" href="#/work">← All the Work</a><p class="kicker" id="pieceKicker">The Work</p><h1 id="pieceTitle">—</h1><p id="pieceIntro">—</p></div>
-  <figure class="detail-hero"><img id="pieceImg" src="assets/parts_bench.webp" alt="Piece image" /></figure>
+  <figure class="detail-hero"><img id="pieceImg" src="assets/piece_manifold.webp" alt="Piece image" /></figure>
   <div class="detail-grid"><div><h2>How It Was Made</h2><p class="lede" id="pieceLede">—</p><ul class="detail-list" id="pieceList"></ul><p style="margin-top:24px"><a class="btn btn-ghost" id="pieceCapLink" href="#/capabilities">See the Capability Behind It</a></p></div>
   <aside class="spec-card"><h3>Job Notes</h3><div id="pieceSpecs"></div><a class="btn btn-amber" href="#/quote">Need Something Like This?</a></aside></div>
 </div></section>
@@ -114,8 +114,8 @@ footer{border-top:1px solid var(--line-soft);padding:40px 0 48px}.foot-grid{disp
   <div class="page-head reveal"><p class="kicker">How It Works</p><h1>From File or Broken Part to Finished Part</h1><p>Five simple steps, all in our Houston shop. No hand-offs to other vendors, no mystery about who's working on your job.</p></div>
   <figure class="photo reveal"><img src="assets/engine_fit.webp" alt="Hands fitting a grey 3D printed manifold prototype onto a small engine for a fit check" /><figcaption><b>Fit Check</b>A printed manifold prototype being offered up to the engine it was made for. If it doesn't fit here, it doesn't ship.</figcaption></figure>
   <div class="process-grid"><div class="reveal">
-    <figure class="process-photo"><img src="assets/small_printer.webp" alt="Benchtop printer printing a small engine bracket while it is checked with calipers" loading="lazy" /><figcaption>Printing on the bench — a bracket coming off the machine, checked as it goes.</figcaption></figure>
-    <figure class="process-photo"><img src="assets/small_shop.webp" alt="Inside the small Apex One shop — a row of printers, filament shelves, and finished-parts bins" loading="lazy" /><figcaption>Inside the shop: a small row of printers, filament on the shelf, finished parts in labelled bins.</figcaption></figure>
+    <figure class="process-photo"><img src="assets/part_removal.webp" alt="A finished printed bracket being lifted off the build plate by hand" loading="lazy" /><figcaption>Printing on the bench — a bracket coming off the machine, checked as it goes.</figcaption></figure>
+    <figure class="process-photo"><img src="assets/printer_row.webp" alt="A row of printers running on the bench, filament spools mounted above them" loading="lazy" /><figcaption>Inside the shop: a small row of printers, filament on the shelf, finished parts in labelled bins.</figcaption></figure>
   </div>
   <ol class="steps reveal">
     <li><span class="step-num">1</span><div><h3>Send a File, a Photo, or the Old Part</h3><p>STL, STEP, or OBJ if you have one. No file? Send photos and measurements, or bring in the broken part and we'll work from it.</p></div></li>
@@ -135,7 +135,7 @@ footer{border-top:1px solid var(--line-soft);padding:40px 0 48px}.foot-grid{disp
     <p>Local customers pick up in Houston; everyone else gets their parts packed carefully and shipped. One part or a small batch — both are welcome here.</p>
     <p style="margin-top:22px"><a class="btn btn-amber" href="#/quote">Start a Job</a></p>
   </div>
-  <figure class="about-photo reveal"><img src="assets/small_shop.webp" alt="Inside the Apex One shop — printers on a bench, filament spools and bins of finished small parts" loading="lazy" /><figcaption>The shop as it is: a bench of printers, filament on the shelf, and bins of finished brackets, gears, and mounts.</figcaption></figure></div>
+  <figure class="about-photo reveal"><img src="assets/about_shop.webp" alt="The Apex One bench laid out with printed brackets, gears, housings and fixtures, with the printer and tool wall behind" loading="lazy" /><figcaption>The shop as it is: a bench of printers, filament on the shelf, and bins of finished brackets, gears, and mounts.</figcaption></figure></div>
   <div class="values reveal">
     <div class="value"><b>Right-Sized, Honestly</b><span>We say plainly what we make — small parts up to engine-component size — and pass on jobs that belong in a bigger shop.</span></div>
     <div class="value"><b>Hands-On</b><span>Every part is measured, fit-checked, and finished by hand. If it isn't right on our bench, it doesn't leave.</span></div>
@@ -181,37 +181,37 @@ footer{border-top:1px solid var(--line-soft);padding:40px 0 48px}.foot-grid{disp
 (function(){
 "use strict";
 var CAPS=[
- {id:"engine",num:"01",title:"Engine & Mechanical Parts",img:"assets/parts_bench.webp",alt:"3D printed valve covers, manifold prototype, gears and housings on a workbench with an engine behind",
+ {id:"engine",num:"01",title:"Engine & Mechanical Parts",img:"assets/cap_engine.webp",alt:"A printed gearbox housing with gears and linkage parts on the workbench",
   short:"Valve covers, manifold prototypes, brackets, mounts, and housings — up to about the size of a van or truck engine component.",
   intro:"Engine and mechanical parts for vans, trucks, and equipment — printed, checked, and fit-tested on the bench.",
   lede:"This is our biggest category, and 'biggest' still means bench-sized. A valve cover, an intake manifold prototype, a bracket or mount — parts that live in an engine bay or on a machine, printed to your file or measured from your original.",
   points:[["Covers & housings","Valve covers, housings, and enclosures printed to fit, with bolt patterns checked against the real thing."],["Manifold & intake prototypes","Prototype manifolds and intake pieces for fit checks before you commit to final production."],["Brackets & mounts","Engine, accessory, and equipment brackets — shaped for the space they have to live in."],["Fit-checked first","Where we can, prototypes are offered up to the engine or machine they were made for before they count as done."]],
   specs:[["Size","Handheld to engine-bay size (up to ~36 in)"],["Starts from","CAD file, photos, or your original part"],["Typical jobs","Covers, housings, brackets, prototypes"],["Delivery","Pickup in Houston or shipped"]]},
- {id:"tooling",num:"02",title:"Tool Parts, Jigs & Fixtures",img:"assets/small_printer.webp",alt:"A small printed bracket being checked with calipers at the printer",
+ {id:"tooling",num:"02",title:"Tool Parts, Jigs & Fixtures",img:"assets/cap_tooling.webp",alt:"A pegboard wall of shop tools held in printed brackets and holders, printers on the bench below",
   short:"The guides, holders, jigs, fixtures, and tool parts that make a job go faster — made for your bench, your tools, your work.",
   intro:"Custom jigs, fixtures, holders, and replacement tool parts, printed for the way you actually work.",
   lede:"A good jig pays for itself in a week. We print drilling and assembly guides, holding fixtures, tool holders, and the small plastic parts inside tools that break and can't be bought on their own.",
   points:[["Made for your job","Fixtures shaped around your part, your tool, and your process — not a generic catalogue piece."],["Tool parts & holders","Replacement knobs, guards, holders, and organisers that keep a bench working."],["Quick to adjust","Need it 5 mm wider after a trial? That's an easy reprint, not a new tooling bill."],["One or a set","A single fixture for one bench, or a matching set for the whole shop."]],
   specs:[["Size","Mostly handheld"],["Starts from","File, sketch, or the tool/part itself"],["Typical jobs","Jigs, fixtures, guides, holders"],["Delivery","Pickup in Houston or shipped"]]},
- {id:"prototypes",num:"03",title:"Prototypes & Fit Checks",img:"assets/engine_fit.webp",alt:"Hands fitting a grey printed manifold prototype onto an engine for a fit check",
+ {id:"prototypes",num:"03",title:"Prototypes & Fit Checks",img:"assets/cap_prototypes.webp",alt:"A grey printed prototype housing being measured with a caliper during a fit check",
   short:"Hold it, fit it, and find the problem on the bench — before you spend real money on final production.",
   intro:"Physical prototypes you can bolt on, hold up, and test-fit — so changes happen cheap, early, and on paper's terms.",
   lede:"A prototype you can actually fit beats a rendering every time. We print true-size prototypes of parts and products so you can check clearances, bolt holes, and feel — then adjust the file and print again until it's right.",
   points:[["True size, true fit","Printed at full size so bolt patterns, clearances, and reach can be checked for real."],["Fast turns","Small parts print quickly, so a second or third version is days, not months."],["Honest feedback","If we spot a thin wall or a fit problem while printing, we'll tell you before it costs you."],["Ready for the next step","A proven prototype gives your machinist, moulder, or fabricator a clear target."]],
   specs:[["Size","Handheld to engine-bay size"],["Starts from","CAD file or concept model"],["Typical jobs","Fit checks, mock-ups, test versions"],["Delivery","Pickup in Houston or shipped"]]},
- {id:"replacement",num:"04",title:"Replacement & Hard-to-Find Parts",img:"assets/parts_bench.webp",alt:"Printed replacement gears, housings and small components laid out on a bench",
+ {id:"replacement",num:"04",title:"Replacement & Hard-to-Find Parts",img:"assets/cap_replacement.webp",alt:"A large printed replacement gear on a worn bench with wrenches and motor housings",
   short:"The clip, gear, knob, or cover that's discontinued, back-ordered, or never sold separately — measured from yours and reprinted.",
   intro:"Discontinued and hard-to-find small parts, recreated from your original — even a broken one.",
   lede:"Every shop and garage has one: the small part that broke, isn't made anymore, and holds up a whole machine. Bring us the original — broken is fine — and we'll measure it, model it, and print a replacement that fits.",
   points:[["From your original","We work from the part itself, so dimensions come from the real thing, not a guess."],["Broken is okay","A cracked or worn original usually still tells us what we need. Photos help too."],["One is enough","No minimum order. If you only need the one clip or gear, that's a job we'll take."],["Spares while you're at it","Once the file exists, printing a spare or two for the shelf is easy."]],
   specs:[["Size","Mostly handheld"],["Starts from","Your original part or photos + measurements"],["Typical jobs","Gears, clips, knobs, covers, guides"],["Delivery","Pickup in Houston or shipped"]]},
- {id:"batch",num:"05",title:"Small-Batch Production",img:"assets/small_shop.webp",alt:"A small row of printers with bins of finished small parts in the Apex One shop",
+ {id:"batch",num:"05",title:"Small-Batch Production",img:"assets/cap_batch.webp",alt:"A row of identical printed parts being inspected one by one before they ship",
   short:"Short runs of the same part — 10, 25, 50 at a time — without tooling costs or a factory minimum.",
   intro:"Repeat runs of small parts for shops, sellers, and small manufacturers — consistent, checked, and re-orderable.",
   lede:"When you need more than one but nowhere near a factory run, that's our sweet spot. We print small batches of brackets, housings, mounts, and components, check them as a set, and keep your file so re-orders match the first run.",
   points:[["No tooling bill","Printing skips moulds and setup costs, so short runs stay sensible."],["Consistent sets","Parts printed, cleaned, and checked together so a batch matches part to part."],["Re-order ready","Your file stays on hand — a repeat order is a phone call, not a new project."],["Grows with you","Start with 10 to prove it out, then step up the quantity when demand does."]],
   specs:[["Quantities","Typically 2–50+ per run"],["Starts from","CAD file or a proven prototype"],["Typical jobs","Brackets, housings, mounts, components"],["Delivery","Pickup in Houston or shipped"]]},
- {id:"finishing",num:"06",title:"Finishing, Hardware & Light Assembly",img:"assets/small_printer.webp",alt:"A finished small bracket being measured with digital calipers on the workbench",
+ {id:"finishing",num:"06",title:"Finishing, Hardware & Light Assembly",img:"assets/cap_finishing.webp",alt:"Hands assembling a finished printed part with hardware on the bench",
   short:"Cleaning, sanding, priming, paint, threaded inserts and hardware — so your part arrives ready to use, not as a kit of chores.",
   intro:"The finishing touches that turn a raw print into a working part: cleaned, fitted with hardware, and assembled where needed.",
   lede:"A raw print is most of the way there, not all of it. We remove supports, clean and sand edges, fit threaded inserts, screws, and hardware, and assemble multi-piece parts — so what you pick up is ready to bolt on and use.",
@@ -219,25 +219,25 @@ var CAPS=[
   specs:[["Scope","Finish-only or with a print job"],["Options","Sanded, primed, painted, hardware fitted"],["Assembly","Light assembly of multi-piece parts"],["Delivery","Pickup in Houston or shipped"]]}
 ];
 var PIECES=[
- {id:"manifold-proto",cls:"",cap:"prototypes",title:"Intake Manifold — Prototype Fit Check",img:"assets/engine_fit.webp",alt:"Hands fitting a grey printed manifold prototype onto an engine",
+ {id:"manifold-proto",cls:"",cap:"prototypes",title:"Intake Manifold — Prototype Fit Check",img:"assets/piece_manifold.webp",alt:"A metal 3D printer building a lattice metal part on its build platform",
   line:"A true-size manifold prototype, printed to be offered up to the engine before final production.",
   intro:"A printed intake manifold prototype being test-fitted to the engine it was designed for.",
   lede:"This is why prototypes exist. The manifold was printed at full size from the customer's file, then fitted to the engine on the bench — bolt holes, clearances, and ports all checked in metal-and-plastic reality, not on a screen.",
   points:[["Printed true to size","Full-size print so every mounting point could be checked against the engine."],["Fitted by hand","Offered up, adjusted, and marked where the file needed changes."],["Cheap lessons","The changes found here cost a reprint — not a scrapped production part."]],
   specs:[["Type","Prototype — engine part"],["Size","Engine-bay size"],["Material note","Printed prototype for fit, not final use"],["Final step","Checked, marked, returned with notes"]]},
- {id:"covers-housings",cls:"",cap:"engine",title:"Valve Covers & Housings",img:"assets/parts_bench.webp",alt:"Printed valve covers, gears, housings and fixtures laid out on a workbench",
+ {id:"covers-housings",cls:"",cap:"engine",title:"Valve Covers & Housings",img:"assets/piece_covers.webp",alt:"Printed housings, gears and brackets laid out flat on the bench",
   line:"Covers, housings, and gears printed as a set and checked together on the bench.",
   intro:"A bench of engine-side parts: valve covers, housings, and gears printed for fit and function.",
   lede:"Covers and housings are everyday work here. These were printed from customer files, cleaned up, and laid out as a set — bolt patterns and mating faces checked before they left, alongside the gears and small fixtures from the same week's jobs.",
   points:[["Printed as a set","Matching parts run together so they agree with each other."],["Faces & bolt patterns checked","The surfaces that have to seal and align get the closest look."],["Ready to fit","Cleaned and finished, not raw off the machine."]],
   specs:[["Type","Engine parts"],["Size","Handheld to medium"],["Quantity","Small set"],["Final step","Checked and packed"]]},
- {id:"engine-bracket",cls:"",cap:"engine",title:"Engine Bracket — Checked as It Prints",img:"assets/small_printer.webp",alt:"A printed engine bracket being checked with calipers at the printer",
+ {id:"engine-bracket",cls:"",cap:"engine",title:"Engine Bracket — Checked as It Prints",img:"assets/piece_bracket.webp",alt:"A printed engine bracket on its build plate, lifted off the printer by hand",
   line:"A sturdy bracket coming off the printer, calipers already on it.",
   intro:"A replacement engine bracket mid-job: printed, then measured before it ever leaves the bench.",
   lede:"Brackets are unglamorous and essential — when one breaks, the thing it holds doesn't work. This one was printed to the measured dimensions of the original and checked with calipers as it came off the machine, so the holes land where the bolts are.",
   points:[["Measured from the original","Dimensions taken from the customer's part, not estimated."],["Checked during the job","Caliper checks while there's still time to adjust."],["Made to be bolted on","Holes and faces finished so it fits straight onto the engine."]],
   specs:[["Type","Replacement / engine part"],["Size","Handheld"],["Quantity","One, plus a spare"],["Final step","Measured, cleaned, ready"]]},
- {id:"shop-fixtures",cls:"",cap:"tooling",title:"Jigs, Fixtures & Bench Helpers",img:"assets/small_shop.webp",alt:"Printers, filament shelves and bins of finished jigs and small parts in the shop",
+ {id:"shop-fixtures",cls:"",cap:"tooling",title:"Jigs, Fixtures & Bench Helpers",img:"assets/piece_fixtures.webp",alt:"Printed jigs, fixtures and bench helpers spread across the workbench, printers behind",
   line:"The shop itself runs on printed helpers — bins, holders, guides, and fixtures.",
   intro:"A look at our own shelves: the same kind of jigs, holders, and fixtures we print for customers, in daily use here.",
   lede:"We use what we sell. The bins, clamps, holders, and guides on our shelves are printed parts, made for our bench and our tools. Customer fixture jobs get the same treatment: designed around the job, printed, tried, and adjusted until the work goes easier.",
