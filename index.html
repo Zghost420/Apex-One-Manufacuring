@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Apex One Manufacturing LLC — small-parts 3D printing in Houston, Texas. Tool parts, engine parts, brackets, housings, prototypes and small-batch runs. Our biggest jobs are about the size of a van or truck engine component." />
+<link rel="icon" href="assets/logo.png" />
+<title>Apex One Manufacturing — Small-Parts 3D Printing, Houston TX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#0d0c0a;--bg-2:#14120e;--bg-3:#1a1712;--panel:#171410;--line:#2c271e;--line-soft:#221e17;--ink:#f2ede3;--ink-2:#c9c0ae;--ink-3:#9a8f78;--amber:#e2a63d;--amber-2:#f0bc58;--amber-deep:#b97f22;--font-display:"Oswald","Arial Narrow",sans-serif;--font-body:"Barlow","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}img{display:block;max-width:100%}a{color:inherit}h1,h2,h3{font-family:var(--font-display);margin:0;text-transform:uppercase}p{margin:0}.wrap{width:min(1180px,100% - 40px);margin-inline:auto}::selection{background:var(--amber);color:#171106}
+.topbar{position:sticky;top:0;z-index:60;background:rgba(13,12,10,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-soft)}.topbar-in{display:flex;align-items:center;gap:22px;min-height:72px;padding-block:8px}.brand{display:flex;align-items:center;gap:13px;text-decoration:none;flex:none}.brand img{width:44px;height:52px;object-fit:contain}.brand .wm-top{font-family:var(--font-display);font-weight:700;font-size:23px;letter-spacing:.06em;line-height:1}.brand .wm-top em{font-style:normal;color:var(--amber)}.brand .wm-sub{display:block;margin-top:3px;font-size:10px;font-weight:600;letter-spacing:.42em;color:var(--ink-3);text-transform:uppercase}.topnav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}.topnav a{text-decoration:none;padding:10px 13px;min-height:42px;display:inline-flex;align-items:center;font-family:var(--font-display);font-weight:500;font-size:14px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-2);border-bottom:2px solid transparent}.topnav a:hover{color:var(--amber-2)}.topnav a.on{color:var(--amber-2);border-bottom-color:var(--amber)}.top-phone{flex:none;text-decoration:none;display:inline-flex;align-items:center;gap:9px;min-height:42px;padding:8px 15px;border:1px solid var(--amber-deep);font-family:var(--font-display);font-weight:600;font-size:14.5px;letter-spacing:.07em;color:var(--amber-2)}.top-phone svg{width:15px;height:15px}
+.view{display:none}.view.active{display:block;animation:viewIn .5s ease both}@keyframes viewIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}.reveal.in{opacity:1;transform:none}@media(prefers-reduced-motion:reduce){.view.active{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:13px 26px;font-family:var(--font-display);font-weight:600;font-size:15.5px;letter-spacing:.13em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;cursor:pointer;background:none}.btn-amber{background:var(--amber);color:#171106}.btn-amber:hover{background:var(--amber-2)}.btn-ghost{border-color:var(--line);color:var(--ink)}.btn-ghost:hover{border-color:var(--amber);color:var(--amber-2)}
+.kicker{font-family:var(--font-display);font-weight:500;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--amber);display:flex;align-items:center;gap:12px;margin-bottom:14px}.kicker::after{content:"";height:1px;width:48px;background:var(--amber-deep)}
+.page-head{padding:clamp(44px,6vw,68px) 0 clamp(26px,4vw,38px)}.page-head h1{font-size:clamp(34px,5vw,52px);font-weight:700;line-height:1.05}.page-head p{margin-top:14px;font-size:18px;color:var(--ink-2);max-width:640px}
+.section{padding:clamp(48px,7vw,80px) 0}.section-head{max-width:720px;margin-bottom:clamp(30px,4vw,44px)}.section-head h2{font-size:clamp(30px,4.4vw,44px);font-weight:700;line-height:1.08}.section-head p{margin-top:12px;font-size:17.5px;color:var(--ink-2);max-width:600px}
+.crumb{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-family:var(--font-display);font-size:13px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--amber-2);margin-bottom:20px;min-height:44px}
+.hero-img{margin:0;overflow:hidden;border-bottom:1px solid var(--line-soft);background:#000}.hero-img img{width:100%;aspect-ratio:16/7.2;object-fit:cover}
+.hero-below{padding:clamp(30px,4.5vw,48px) 0 clamp(28px,4vw,40px)}.hero-below .hk{font-family:var(--font-display);font-weight:500;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--amber-2);display:flex;align-items:center;gap:12px;margin-bottom:12px}.hero-below .hk::before{content:"";width:40px;height:2px;background:var(--amber)}.hero-below h1{font-size:clamp(38px,6vw,64px);font-weight:700;line-height:1}.hero-below h1 .dot{color:var(--amber)}.hero-below p{margin-top:14px;max-width:640px;font-size:clamp(16.5px,2vw,19.5px);color:var(--ink-2)}.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.stat-strip{border-top:1px solid rgba(226,166,61,.25)}.stat-grid{display:grid;grid-template-columns:repeat(4,1fr)}.stat{padding:20px 20px 18px;border-left:1px solid var(--line-soft)}.stat:first-child{border-left:none;padding-left:0}.stat b{display:block;font-family:var(--font-display);font-weight:600;font-size:16px;letter-spacing:.04em;text-transform:uppercase}.stat span{display:block;margin-top:3px;font-size:14.5px;color:var(--ink-3);line-height:1.45}
+.tile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.tile{position:relative;display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line-soft);overflow:hidden;text-align:left;width:100%;cursor:pointer;padding:0;color:var(--ink)}.tile figure{margin:0;aspect-ratio:3/2;overflow:hidden;background:#000}.tile figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}.tile:hover figure img{transform:scale(1.04)}.tile-body{padding:20px 22px 22px}.tile-num{font-family:var(--font-display);font-weight:600;font-size:12px;letter-spacing:.28em;color:var(--amber)}.tile h3{font-size:20px;font-weight:600;line-height:1.18;margin-top:6px}.tile p{margin-top:8px;font-size:15.5px;color:var(--ink-2);line-height:1.55}.tile .go{display:inline-flex;margin-top:13px;font-family:var(--font-display);font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--amber-2)}
+.band{position:relative;overflow:hidden;border-block:1px solid var(--line-soft)}.band>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.band-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,10,8,.95),rgba(11,10,8,.78) 60%,rgba(11,10,8,.45))}.band-in{position:relative;z-index:2;padding:clamp(52px,8vw,84px) 0;max-width:620px}.band-in h2{font-size:clamp(30px,4.4vw,44px);font-weight:700;line-height:1.08}.band-in p{margin-top:14px;font-size:17.5px;color:#ddd5c3;max-width:540px}.cap-list{list-style:none;margin:24px 0 28px;padding:0}.cap-list li{display:flex;gap:12px;padding:11px 0;border-top:1px solid rgba(226,166,61,.22);font-size:16px;color:var(--ink-2)}.cap-list li b{color:var(--ink)}.cap-list .tick{color:var(--amber);font-weight:700;flex:none}
+.work-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.photo{margin:0 0 clamp(28px,4vw,40px);overflow:hidden;border:1px solid var(--line-soft);background:#000}.photo img{width:100%;aspect-ratio:16/8.4;object-fit:cover}.photo figcaption{padding:13px 17px;font-size:14.5px;color:var(--ink-3);background:var(--panel)}.photo figcaption b{color:var(--amber-2);font-family:var(--font-display);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:12px;display:block;margin-bottom:2px}
+.detail-hero{margin:0;overflow:hidden;border:1px solid var(--line-soft);background:#000}.detail-hero img{width:100%;aspect-ratio:16/8;object-fit:cover}.detail-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(28px,4vw,52px);align-items:start;padding:clamp(30px,4vw,48px) 0 clamp(56px,7vw,84px)}.detail-grid h2{font-size:clamp(26px,3.6vw,38px);font-weight:700;line-height:1.08}.detail-grid .lede{margin-top:12px;font-size:18px;color:var(--ink-2)}.detail-list{list-style:none;margin:22px 0 0;padding:0}.detail-list li{padding:13px 0;border-top:1px solid var(--line-soft)}.detail-list li b{display:block;font-family:var(--font-display);font-weight:600;font-size:16px;letter-spacing:.03em;text-transform:uppercase}.detail-list li span{display:block;margin-top:3px;font-size:15.5px;color:var(--ink-2)}
+.spec-card{background:var(--panel);border:1px solid var(--line-soft);padding:24px 22px;position:sticky;top:96px}.spec-card h3{font-size:18px;font-weight:600;margin-bottom:12px}.spec-row{padding:10px 0;border-top:1px solid var(--line-soft);font-size:15px}.spec-row:first-of-type{border-top:none;padding-top:0}.spec-row span{display:block;font-family:var(--font-display);font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-3);margin-bottom:2px}.spec-row b{font-weight:600}.spec-card .btn{width:100%;margin-top:18px}
+.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;padding-bottom:clamp(56px,7vw,84px)}.work-item{margin:0;overflow:hidden;background:var(--panel);border:1px solid var(--line-soft);padding:0;cursor:pointer;text-align:left;width:100%;display:flex;flex-direction:column;color:var(--ink)}.work-item img{width:100%;aspect-ratio:16/10;object-fit:cover}.work-item figcaption{padding:15px 18px 17px;font-family:var(--font-display);font-weight:500;font-size:15px;letter-spacing:.08em;text-transform:uppercase}.work-item figcaption small{display:block;margin-top:3px;font-family:var(--font-body);font-size:13.5px;letter-spacing:0;text-transform:none;color:var(--ink-2)}
+.process-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,4vw,60px);align-items:start;padding-bottom:clamp(56px,7vw,84px)}.process-photo{margin:0;overflow:hidden;border:1px solid var(--line-soft)}.process-photo img{width:100%;aspect-ratio:3/2;object-fit:cover}.process-photo figcaption{padding:13px 17px;font-size:14.5px;color:var(--ink-3);background:var(--panel)}.process-photo+.process-photo{margin-top:16px}.steps{list-style:none;margin:0;padding:0}.steps li{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--line-soft)}.steps li:first-child{border-top:none;padding-top:4px}.step-num{font-family:var(--font-display);font-weight:700;font-size:30px;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--amber)}.steps h3{font-size:19px;font-weight:600}.steps p{margin-top:4px;font-size:15.5px;color:var(--ink-2)}
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(28px,4vw,52px);align-items:start;padding-bottom:clamp(36px,5vw,52px)}.about-grid .lede{font-size:18.5px;color:var(--ink-2)}.about-grid p+p{margin-top:14px;color:var(--ink-2);font-size:16.5px}.about-photo{margin:0;overflow:hidden;border:1px solid var(--line-soft)}.about-photo img{width:100%;aspect-ratio:3/2;object-fit:cover}.about-photo figcaption{padding:13px 17px;font-size:14.5px;color:var(--ink-3);background:var(--panel)}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:clamp(56px,7vw,84px)}.value{background:var(--panel);border:1px solid var(--line-soft);padding:22px 20px}.value b{display:block;font-family:var(--font-display);font-weight:600;font-size:17px;text-transform:uppercase}.value span{display:block;margin-top:6px;font-size:15px;color:var(--ink-2);line-height:1.55}
+.quote-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(30px,4vw,56px);align-items:start;padding-bottom:clamp(56px,7vw,84px)}.quote-form{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-family:var(--font-display);font-weight:500;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-2)}.field input,.field select,.field textarea{background:var(--bg);border:1px solid var(--line);color:var(--ink);font-family:var(--font-body);font-size:16px;padding:12px 13px;min-height:48px;border-radius:3px;width:100%}.field textarea{min-height:105px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--amber);outline-offset:1px}.config-summary{grid-column:1/-1;background:var(--bg-3);border:1px solid var(--amber-deep);padding:16px 18px}.config-summary h3{font-size:14px;font-weight:600;letter-spacing:.12em;color:var(--amber-2);margin-bottom:5px}.config-summary p{font-size:15.5px;color:var(--ink-2)}.form-note{grid-column:1/-1;font-size:14.5px;color:var(--ink-3)}.form-note b{color:var(--ink-2)}.submit-btn{grid-column:1/-1;justify-self:start}.thanks{display:none;border:1px solid var(--amber-deep);background:var(--bg-3);padding:30px 26px}.thanks.show{display:block}.thanks h3{font-size:24px;font-weight:600;color:var(--amber-2);margin-bottom:8px}.thanks p{color:var(--ink-2)}
+.contact-card{background:var(--panel);border:1px solid var(--line-soft);padding:26px 24px;position:sticky;top:96px}.contact-card h3{font-size:20px;font-weight:600;margin-bottom:16px}.contact-row{padding:12px 0;border-top:1px solid var(--line-soft)}.contact-row:first-of-type{border-top:none;padding-top:0}.contact-row span{display:block;font-family:var(--font-display);font-size:11.5px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--ink-3);margin-bottom:3px}.contact-row a,.contact-row b{font-size:18px;font-weight:600;text-decoration:none}.contact-row a:hover{color:var(--amber-2)}.contact-card .fine{margin-top:16px;font-size:14px;color:var(--ink-3);line-height:1.55}.contact-logo{display:flex;align-items:center;gap:13px;margin-bottom:20px}.contact-logo img{width:48px;height:58px;object-fit:contain}
+footer{border-top:1px solid var(--line-soft);padding:40px 0 48px}.foot-grid{display:flex;flex-wrap:wrap;gap:24px 44px;align-items:flex-start;justify-content:space-between}.foot-brand{display:flex;gap:14px;align-items:flex-start}.foot-brand img{width:44px;height:52px;object-fit:contain}.foot-brand .wm-top{font-family:var(--font-display);font-weight:700;font-size:19px;letter-spacing:.05em}.foot-brand .wm-top em{font-style:normal;color:var(--amber)}.foot-brand p{margin-top:5px;font-size:14px;color:var(--ink-3);max-width:320px}.foot-nav{display:flex;flex-wrap:wrap;gap:6px 20px}.foot-nav a{text-decoration:none;font-family:var(--font-display);font-size:13px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:var(--ink-2);padding:8px 0;min-height:40px;display:inline-flex;align-items:center}.foot-nav a:hover{color:var(--amber-2)}.foot-meta{font-size:14.5px;color:var(--ink-2);line-height:1.9}.foot-meta a{text-decoration:none}.foot-legal{margin-top:26px;padding-top:18px;border-top:1px solid var(--line-soft);font-size:13px;color:var(--ink-3)}
+@media(max-width:1020px){.tile-grid{grid-template-columns:repeat(2,1fr)}.process-grid,.quote-grid,.detail-grid,.about-grid{grid-template-columns:1fr}.spec-card,.contact-card{position:static}.work-strip{grid-template-columns:repeat(2,1fr)}.values{grid-template-columns:1fr}}
+@media(max-width:820px){.brand .wm-sub{display:none}.topbar-in{flex-wrap:wrap;gap:8px 14px}.top-phone{margin-left:auto}.topnav{order:3;flex-basis:100%;margin-left:0;border-top:1px solid var(--line-soft);padding-top:6px}.topnav a{padding:8px 9px;min-height:40px;font-size:12.5px}}
+@media(max-width:760px){.stat-grid{grid-template-columns:1fr 1fr}.stat{padding:16px 14px 14px 0}.stat:nth-child(odd){border-left:none}.stat:nth-child(even){padding-left:14px}.tile-grid,.work-grid{grid-template-columns:1fr}.quote-form{grid-template-columns:1fr}.hero-img img{aspect-ratio:4/3}.steps li{grid-template-columns:42px 1fr;gap:12px}.step-num{font-size:25px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap topbar-in">
+<a class="brand" href="#/home" aria-label="Apex One Manufacturing — home"><img src="assets/logo.png" alt="" /><span><span class="wm-top">APEX <em>ONE</em></span><span class="wm-sub">Manufacturing</span></span></a>
+<nav class="topnav" aria-label="Main"><a href="#/home" data-nav="home">Home</a><a href="#/capabilities" data-nav="capabilities">Capabilities</a><a href="#/work" data-nav="work">The Work</a><a href="#/process" data-nav="process">Process</a><a href="#/about" data-nav="about">About</a><a href="#/quote" data-nav="quote">Get a Quote</a></nav>
+<a class="top-phone" href="tel:+17135550100"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(713) 555-0100</a>
+</div></header>
+
+<main id="top">
+<section class="view" id="view-home">
+  <figure class="hero-img"><img src="assets/small_printer.webp" alt="A benchtop printer in the Apex One shop printing a small engine bracket while hands check it with calipers" /></figure>
+  <div class="hero-below"><div class="wrap">
+    <p class="hk">Small-Parts 3D Printing · Houston, Texas</p>
+    <h1>Small Parts.<br />Done Right<span class="dot">.</span></h1>
+    <p>We're a small Houston shop that prints the parts other jobs actually run on — tool parts, brackets, housings, and engine parts. Our biggest work is about the size of a van or truck engine component. Nothing monumental, nothing oversized — just parts that fit, checked by hand, and ready to use.</p>
+    <div class="hero-ctas"><a class="btn btn-amber" href="#/quote">Get a Quote</a><a class="btn btn-ghost" href="#/work">See the Work</a><a class="btn btn-ghost" href="#/capabilities">What We Make</a></div>
+  </div></div>
+  <div class="stat-strip"><div class="wrap"><div class="stat-grid">
+    <div class="stat"><b>Handheld to Engine-Bay Size</b><span>Most parts fit in your hands. The largest are engine components — not engines, not locomotives.</span></div>
+    <div class="stat"><b>One-Off to Small Batch</b><span>A single replacement part, or a short run of 10, 25, or 50.</span></div>
+    <div class="stat"><b>Checked by Hand</b><span>Measured with calipers and fit-checked before it leaves the bench.</span></div>
+    <div class="stat"><b>Talk to the Shop</b><span>You deal with the people printing your part — no sales layer in between.</span></div>
+  </div></div></div>
+
+  <div class="section"><div class="wrap">
+    <div class="section-head reveal"><p class="kicker">What We Make</p><h2>Parts for Tools,<br />Engines &amp; Everyday Jobs</h2><p>Six kinds of work, each with its own page. If your part is on that scale, we can probably print it.</p></div>
+    <div class="tile-grid" id="homeTiles"></div>
+  </div></div>
+
+  <div class="band"><img src="assets/small_shop.webp" alt="" aria-hidden="true" loading="lazy" /><div class="band-shade"></div><div class="wrap"><div class="band-in reveal">
+    <p class="kicker">The Shop</p><h2>A Small Shop, On Purpose</h2>
+    <p>We're not a plant and we don't pretend to be. A few printers, a workbench, shelves of filament and finished parts — and the same people from quote to pickup. That keeps overhead low, turnaround honest, and quality personal.</p>
+    <ul class="cap-list">
+      <li><span class="tick">—</span><span><b>Right-sized equipment</b> for brackets, housings, fixtures, and engine-bay parts.</span></li>
+      <li><span class="tick">—</span><span><b>Fit-checked on the bench</b> — like the manifold prototype we test against a real engine.</span></li>
+      <li><span class="tick">—</span><span><b>Local pickup in Houston</b>, or carefully packed and shipped if you're farther out.</span></li>
+    </ul>
+    <a class="btn btn-amber" href="#/about">More About the Shop</a>
+  </div></div></div>
+
+  <div class="section"><div class="wrap">
+    <div class="section-head reveal"><p class="kicker">Recent Work</p><h2>Parts Off the Bench</h2><p>Real kinds of jobs we run — small, practical, and made to be used. Tap one for the details.</p></div>
+    <div class="work-strip" id="homeWork"></div>
+    <p style="margin-top:24px" class="reveal"><a class="btn btn-ghost" href="#/work">See All the Work</a></p>
+  </div></div>
+</section>
+
+<section class="view" id="view-capabilities"><div class="wrap">
+  <div class="page-head reveal"><p class="kicker">Capabilities</p><h1>Small Parts, Made Carefully</h1><p>Tool parts, engine parts, prototypes, and short runs. If it fits on our bench — roughly up to a van or truck engine component — it's in our wheelhouse.</p></div>
+  <figure class="photo reveal"><img src="assets/parts_bench.webp" alt="Workbench with 3D printed valve covers, an intake manifold prototype, gears, housings and fixtures, with a van engine in the background" /><figcaption><b>On the Bench</b>Valve covers, a manifold prototype, gears, housings, and fixtures — the scale we work at every day. The engine in back is there for fit checks, not for printing.</figcaption></figure>
+  <div class="tile-grid" id="capTiles" style="padding-bottom:clamp(56px,7vw,84px)"></div>
+</div></section>
+
+<section class="view" id="view-capability"><div class="wrap">
+  <div class="page-head" style="padding-bottom:24px"><a class="crumb" href="#/capabilities">← All Capabilities</a><p class="kicker" id="capKicker">Capability</p><h1 id="capTitle">—</h1><p id="capIntro">—</p></div>
+  <figure class="detail-hero"><img id="capImg" src="assets/parts_bench.webp" alt="Capability image" /></figure>
+  <div class="detail-grid"><div><h2>How We Handle It</h2><p class="lede" id="capLede">—</p><ul class="detail-list" id="capList"></ul></div>
+  <aside class="spec-card"><h3>At a Glance</h3><div id="capSpecs"></div><a class="btn btn-amber" href="#/quote">Start This Job</a></aside></div>
+</div></section>
+
+<section class="view" id="view-work"><div class="wrap">
+  <div class="page-head reveal"><p class="kicker">The Work</p><h1>Parts You Can Hold in Your Hands</h1><p>Every job below is bench-scale: a bracket, a cover, a fixture, a prototype. Tap one to see how it was made.</p></div>
+  <div class="work-grid" id="workGrid"></div>
+</div></section>
+
+<section class="view" id="view-piece"><div class="wrap">
+  <div class="page-head" style="padding-bottom:24px"><a class="crumb" href="#/work">← All the Work</a><p class="kicker" id="pieceKicker">The Work</p><h1 id="pieceTitle">—</h1><p id="pieceIntro">—</p></div>
+  <figure class="detail-hero"><img id="pieceImg" src="assets/parts_bench.webp" alt="Piece image" /></figure>
+  <div class="detail-grid"><div><h2>How It Was Made</h2><p class="lede" id="pieceLede">—</p><ul class="detail-list" id="pieceList"></ul><p style="margin-top:24px"><a class="btn btn-ghost" id="pieceCapLink" href="#/capabilities">See the Capability Behind It</a></p></div>
+  <aside class="spec-card"><h3>Job Notes</h3><div id="pieceSpecs"></div><a class="btn btn-amber" href="#/quote">Need Something Like This?</a></aside></div>
+</div></section>
+
+<section class="view" id="view-process"><div class="wrap">
+  <div class="page-head reveal"><p class="kicker">How It Works</p><h1>From File or Broken Part to Finished Part</h1><p>Five simple steps, all in our Houston shop. No hand-offs to other vendors, no mystery about who's working on your job.</p></div>
+  <figure class="photo reveal"><img src="assets/engine_fit.webp" alt="Hands fitting a grey 3D printed manifold prototype onto a small engine for a fit check" /><figcaption><b>Fit Check</b>A printed manifold prototype being offered up to the engine it was made for. If it doesn't fit here, it doesn't ship.</figcaption></figure>
+  <div class="process-grid"><div class="reveal">
+    <figure class="process-photo"><img src="assets/small_printer.webp" alt="Benchtop printer printing a small engine bracket while it is checked with calipers" loading="lazy" /><figcaption>Printing on the bench — a bracket coming off the machine, checked as it goes.</figcaption></figure>
+    <figure class="process-photo"><img src="assets/small_shop.webp" alt="Inside the small Apex One shop — a row of printers, filament shelves, and finished-parts bins" loading="lazy" /><figcaption>Inside the shop: a small row of printers, filament on the shelf, finished parts in labelled bins.</figcaption></figure>
+  </div>
+  <ol class="steps reveal">
+    <li><span class="step-num">1</span><div><h3>Send a File, a Photo, or the Old Part</h3><p>STL, STEP, or OBJ if you have one. No file? Send photos and measurements, or bring in the broken part and we'll work from it.</p></div></li>
+    <li><span class="step-num">2</span><div><h3>We Check Size, Fit &amp; Material</h3><p>We confirm the part is in our size range, pick a material that suits the job, and give you a straight price and timeline.</p></div></li>
+    <li><span class="step-num">3</span><div><h3>We Print It</h3><p>Your part runs on our shop printers — most jobs are handheld to engine-bay size, printed in one piece or a few fitted pieces.</p></div></li>
+    <li><span class="step-num">4</span><div><h3>Clean Up, Finish &amp; Fit-Check</h3><p>Supports removed, edges cleaned, hardware fitted if needed, and dimensions checked with calipers before it counts as done.</p></div></li>
+    <li><span class="step-num">5</span><div><h3>Pickup or Ship</h3><p>Pick it up at the shop in Houston, or we'll pack it well and ship it to you. Simple as that.</p></div></li>
+  </ol></div>
+</div></section>
+
+<section class="view" id="view-about"><div class="wrap">
+  <div class="page-head reveal"><p class="kicker">About Us</p><h1>A Small Houston Shop for Small Parts</h1><p>Apex One Manufacturing LLC is a small 3D printing shop in Houston, Texas. We make practical parts — not showpieces.</p></div>
+  <div class="about-grid"><div class="reveal">
+    <p class="lede">If you need a bracket that broke, a cover nobody stocks anymore, a fixture that would make a job easier, or a prototype you need to hold before you commit — that's our work, day in and day out.</p>
+    <p>Our parts are sized for real use: most fit in your hands, and the largest things we take on are components on the order of a van or truck engine part — a manifold, a housing, a cover. We don't print statues, movie props, or anything you'd need a crane for, and we'd rather tell you that up front than take a job that isn't ours.</p>
+    <p>Because we're small, you talk to the shop directly. The person who quotes your job is close to the person printing it, and every part gets measured and looked over by hand before it goes out. That's the whole advantage of a shop our size, and we lean into it.</p>
+    <p>Local customers pick up in Houston; everyone else gets their parts packed carefully and shipped. One part or a small batch — both are welcome here.</p>
+    <p style="margin-top:22px"><a class="btn btn-amber" href="#/quote">Start a Job</a></p>
+  </div>
+  <figure class="about-photo reveal"><img src="assets/small_shop.webp" alt="Inside the Apex One shop — printers on a bench, filament spools and bins of finished small parts" loading="lazy" /><figcaption>The shop as it is: a bench of printers, filament on the shelf, and bins of finished brackets, gears, and mounts.</figcaption></figure></div>
+  <div class="values reveal">
+    <div class="value"><b>Right-Sized, Honestly</b><span>We say plainly what we make — small parts up to engine-component size — and pass on jobs that belong in a bigger shop.</span></div>
+    <div class="value"><b>Hands-On</b><span>Every part is measured, fit-checked, and finished by hand. If it isn't right on our bench, it doesn't leave.</span></div>
+    <div class="value"><b>Easy to Work With</b><span>One-off or small batch, file or broken part in hand — bring us the problem and we'll talk it through like neighbours.</span></div>
+  </div>
+</div></section>
+
+<section class="view" id="view-quote"><div class="wrap">
+  <div class="page-head reveal"><p class="kicker">Get a Quote</p><h1>Tell Us About Your Part</h1><p>Pick the type, size, and quantity below and watch the summary build. Send it and we'll come back with a price and a timeline — from the shop, not a call centre.</p></div>
+  <div class="quote-grid"><div class="reveal">
+    <form class="quote-form" id="quoteForm" novalidate>
+      <div class="field"><label for="f-name">Your Name</label><input id="f-name" name="name" type="text" autocomplete="name" required /></div>
+      <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required /></div>
+      <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" /></div>
+      <div class="field"><label for="f-type">Part Type</label><select id="f-type" name="type" required><option value="">Select a part type…</option><option>Engine Part</option><option>Tool Part / Jig / Fixture</option><option>Bracket or Mount</option><option>Housing or Cover</option><option>Prototype</option><option>Replacement Part</option><option>Small-Batch Run</option><option>Other Small Part</option></select></div>
+      <div class="field"><label for="f-size">Part Size</label><select id="f-size" name="size"><option value="">Select a size range…</option><option>Handheld (under 6 in)</option><option>Small (6–12 in)</option><option>Medium (12–24 in)</option><option>Engine-bay size (up to about 36 in)</option><option>Not sure yet</option></select></div>
+      <div class="field"><label for="f-finish">Finish</label><select id="f-finish" name="finish"><option value="">Select a finish…</option><option>As printed</option><option>Cleaned &amp; sanded</option><option>Primed / painted</option><option>Hardware fitted</option><option>Not sure yet</option></select></div>
+      <div class="field"><label for="f-qty">Quantity</label><select id="f-qty" name="quantity"><option value="">Select quantity…</option><option>Just one</option><option>A few (2–10)</option><option>Small batch (11–50)</option><option>Repeat run (50+)</option></select></div>
+      <div class="field"><label for="f-deadline">When Do You Need It?</label><input id="f-deadline" name="deadline" type="text" placeholder="Date, or “no rush”" /></div>
+      <div class="config-summary" aria-live="polite"><h3>Your Job So Far</h3><p id="configSummary">Pick a part type, size, and finish — your summary builds here as you go.</p></div>
+      <div class="field full"><label for="f-details">Tell Us About the Part</label><textarea id="f-details" name="details" placeholder="What is it, what does it need to do, and what material or strength matters?"></textarea></div>
+      <p class="form-note"><b>Have a file?</b> STL, STEP, OBJ, or 3MF helps — or send photos and measurements, or bring in the old part. Mention what you have and we'll tell you where to send it.</p>
+      <button class="btn btn-amber submit-btn" type="submit">Request My Quote</button>
+    </form>
+    <div class="thanks" id="quoteThanks" role="status"><h3>Request Received.</h3><p>Thank you — your job is in front of the shop. We read every request ourselves and reply with a price and timeline. Need it sooner? Call us at <a href="tel:+17135550100" style="color:var(--amber-2)">(713) 555-0100</a>.</p></div>
+  </div>
+  <aside class="contact-card reveal"><div class="contact-logo"><img src="assets/logo.png" alt="Apex One Manufacturing logo" /><h3 style="margin:0">Talk to the Shop</h3></div>
+    <div class="contact-row"><span>Phone</span><a href="tel:+17135550100">(713) 555-0100</a></div>
+    <div class="contact-row"><span>Email</span><a href="mailto:quotes@apexonemfg.com">quotes@apexonemfg.com</a></div>
+    <div class="contact-row"><span>Shop</span><b>Houston, Texas</b></div>
+    <p class="fine">Tool parts, engine parts, brackets, housings, and prototypes — handheld up to engine-component size. Local pickup in Houston, or packed and shipped.</p>
+  </aside></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div class="foot-grid">
+  <div class="foot-brand"><img src="assets/logo.png" alt="" /><div><span class="wm-top">APEX <em>ONE</em> MANUFACTURING LLC</span><p>Small-parts 3D printing — tool parts, engine parts &amp; prototypes.</p></div></div>
+  <nav class="foot-nav" aria-label="Footer"><a href="#/capabilities">Capabilities</a><a href="#/work">The Work</a><a href="#/process">Process</a><a href="#/about">About</a><a href="#/quote">Get a Quote</a></nav>
+  <div class="foot-meta">Houston, Texas<br /><a href="tel:+17135550100">(713) 555-0100</a> · <a href="mailto:quotes@apexonemfg.com">quotes@apexonemfg.com</a></div>
+</div><p class="foot-legal">© 2026 Apex One Manufacturing LLC. All rights reserved.</p></div></footer>
+
+<script>
+(function(){
+"use strict";
+var CAPS=[
+ {id:"engine",num:"01",title:"Engine & Mechanical Parts",img:"assets/parts_bench.webp",alt:"3D printed valve covers, manifold prototype, gears and housings on a workbench with an engine behind",
+  short:"Valve covers, manifold prototypes, brackets, mounts, and housings — up to about the size of a van or truck engine component.",
+  intro:"Engine and mechanical parts for vans, trucks, and equipment — printed, checked, and fit-tested on the bench.",
+  lede:"This is our biggest category, and 'biggest' still means bench-sized. A valve cover, an intake manifold prototype, a bracket or mount — parts that live in an engine bay or on a machine, printed to your file or measured from your original.",
+  points:[["Covers & housings","Valve covers, housings, and enclosures printed to fit, with bolt patterns checked against the real thing."],["Manifold & intake prototypes","Prototype manifolds and intake pieces for fit checks before you commit to final production."],["Brackets & mounts","Engine, accessory, and equipment brackets — shaped for the space they have to live in."],["Fit-checked first","Where we can, prototypes are offered up to the engine or machine they were made for before they count as done."]],
+  specs:[["Size","Handheld to engine-bay size (up to ~36 in)"],["Starts from","CAD file, photos, or your original part"],["Typical jobs","Covers, housings, brackets, prototypes"],["Delivery","Pickup in Houston or shipped"]]},
+ {id:"tooling",num:"02",title:"Tool Parts, Jigs & Fixtures",img:"assets/small_printer.webp",alt:"A small printed bracket being checked with calipers at the printer",
+  short:"The guides, holders, jigs, fixtures, and tool parts that make a job go faster — made for your bench, your tools, your work.",
+  intro:"Custom jigs, fixtures, holders, and replacement tool parts, printed for the way you actually work.",
+  lede:"A good jig pays for itself in a week. We print drilling and assembly guides, holding fixtures, tool holders, and the small plastic parts inside tools that break and can't be bought on their own.",
+  points:[["Made for your job","Fixtures shaped around your part, your tool, and your process — not a generic catalogue piece."],["Tool parts & holders","Replacement knobs, guards, holders, and organisers that keep a bench working."],["Quick to adjust","Need it 5 mm wider after a trial? That's an easy reprint, not a new tooling bill."],["One or a set","A single fixture for one bench, or a matching set for the whole shop."]],
+  specs:[["Size","Mostly handheld"],["Starts from","File, sketch, or the tool/part itself"],["Typical jobs","Jigs, fixtures, guides, holders"],["Delivery","Pickup in Houston or shipped"]]},
+ {id:"prototypes",num:"03",title:"Prototypes & Fit Checks",img:"assets/engine_fit.webp",alt:"Hands fitting a grey printed manifold prototype onto an engine for a fit check",
+  short:"Hold it, fit it, and find the problem on the bench — before you spend real money on final production.",
+  intro:"Physical prototypes you can bolt on, hold up, and test-fit — so changes happen cheap, early, and on paper's terms.",
+  lede:"A prototype you can actually fit beats a rendering every time. We print true-size prototypes of parts and products so you can check clearances, bolt holes, and feel — then adjust the file and print again until it's right.",
+  points:[["True size, true fit","Printed at full size so bolt patterns, clearances, and reach can be checked for real."],["Fast turns","Small parts print quickly, so a second or third version is days, not months."],["Honest feedback","If we spot a thin wall or a fit problem while printing, we'll tell you before it costs you."],["Ready for the next step","A proven prototype gives your machinist, moulder, or fabricator a clear target."]],
+  specs:[["Size","Handheld to engine-bay size"],["Starts from","CAD file or concept model"],["Typical jobs","Fit checks, mock-ups, test versions"],["Delivery","Pickup in Houston or shipped"]]},
+ {id:"replacement",num:"04",title:"Replacement & Hard-to-Find Parts",img:"assets/parts_bench.webp",alt:"Printed replacement gears, housings and small components laid out on a bench",
+  short:"The clip, gear, knob, or cover that's discontinued, back-ordered, or never sold separately — measured from yours and reprinted.",
+  intro:"Discontinued and hard-to-find small parts, recreated from your original — even a broken one.",
+  lede:"Every shop and garage has one: the small part that broke, isn't made anymore, and holds up a whole machine. Bring us the original — broken is fine — and we'll measure it, model it, and print a replacement that fits.",
+  points:[["From your original","We work from the part itself, so dimensions come from the real thing, not a guess."],["Broken is okay","A cracked or worn original usually still tells us what we need. Photos help too."],["One is enough","No minimum order. If you only need the one clip or gear, that's a job we'll take."],["Spares while you're at it","Once the file exists, printing a spare or two for the shelf is easy."]],
+  specs:[["Size","Mostly handheld"],["Starts from","Your original part or photos + measurements"],["Typical jobs","Gears, clips, knobs, covers, guides"],["Delivery","Pickup in Houston or shipped"]]},
+ {id:"batch",num:"05",title:"Small-Batch Production",img:"assets/small_shop.webp",alt:"A small row of printers with bins of finished small parts in the Apex One shop",
+  short:"Short runs of the same part — 10, 25, 50 at a time — without tooling costs or a factory minimum.",
+  intro:"Repeat runs of small parts for shops, sellers, and small manufacturers — consistent, checked, and re-orderable.",
+  lede:"When you need more than one but nowhere near a factory run, that's our sweet spot. We print small batches of brackets, housings, mounts, and components, check them as a set, and keep your file so re-orders match the first run.",
+  points:[["No tooling bill","Printing skips moulds and setup costs, so short runs stay sensible."],["Consistent sets","Parts printed, cleaned, and checked together so a batch matches part to part."],["Re-order ready","Your file stays on hand — a repeat order is a phone call, not a new project."],["Grows with you","Start with 10 to prove it out, then step up the quantity when demand does."]],
+  specs:[["Quantities","Typically 2–50+ per run"],["Starts from","CAD file or a proven prototype"],["Typical jobs","Brackets, housings, mounts, components"],["Delivery","Pickup in Houston or shipped"]]},
+ {id:"finishing",num:"06",title:"Finishing, Hardware & Light Assembly",img:"assets/small_printer.webp",alt:"A finished small bracket being measured with digital calipers on the workbench",
+  short:"Cleaning, sanding, priming, paint, threaded inserts and hardware — so your part arrives ready to use, not as a kit of chores.",
+  intro:"The finishing touches that turn a raw print into a working part: cleaned, fitted with hardware, and assembled where needed.",
+  lede:"A raw print is most of the way there, not all of it. We remove supports, clean and sand edges, fit threaded inserts, screws, and hardware, and assemble multi-piece parts — so what you pick up is ready to bolt on and use.",
+  points:[["Cleaned & sanded","Supports removed and edges dressed so the part handles and fits the way it should."],["Hardware fitted","Threaded inserts, screws, and fasteners installed here, not left in a bag for you."],["Primed or painted","A tidy prime or paint finish when the part needs to look the part as well as work."],["Checked last","Final dimensions and fit are verified after finishing, not before it."]],
+  specs:[["Scope","Finish-only or with a print job"],["Options","Sanded, primed, painted, hardware fitted"],["Assembly","Light assembly of multi-piece parts"],["Delivery","Pickup in Houston or shipped"]]}
+];
+var PIECES=[
+ {id:"manifold-proto",cls:"",cap:"prototypes",title:"Intake Manifold — Prototype Fit Check",img:"assets/engine_fit.webp",alt:"Hands fitting a grey printed manifold prototype onto an engine",
+  line:"A true-size manifold prototype, printed to be offered up to the engine before final production.",
+  intro:"A printed intake manifold prototype being test-fitted to the engine it was designed for.",
+  lede:"This is why prototypes exist. The manifold was printed at full size from the customer's file, then fitted to the engine on the bench — bolt holes, clearances, and ports all checked in metal-and-plastic reality, not on a screen.",
+  points:[["Printed true to size","Full-size print so every mounting point could be checked against the engine."],["Fitted by hand","Offered up, adjusted, and marked where the file needed changes."],["Cheap lessons","The changes found here cost a reprint — not a scrapped production part."]],
+  specs:[["Type","Prototype — engine part"],["Size","Engine-bay size"],["Material note","Printed prototype for fit, not final use"],["Final step","Checked, marked, returned with notes"]]},
+ {id:"covers-housings",cls:"",cap:"engine",title:"Valve Covers & Housings",img:"assets/parts_bench.webp",alt:"Printed valve covers, gears, housings and fixtures laid out on a workbench",
+  line:"Covers, housings, and gears printed as a set and checked together on the bench.",
+  intro:"A bench of engine-side parts: valve covers, housings, and gears printed for fit and function.",
+  lede:"Covers and housings are everyday work here. These were printed from customer files, cleaned up, and laid out as a set — bolt patterns and mating faces checked before they left, alongside the gears and small fixtures from the same week's jobs.",
+  points:[["Printed as a set","Matching parts run together so they agree with each other."],["Faces & bolt patterns checked","The surfaces that have to seal and align get the closest look."],["Ready to fit","Cleaned and finished, not raw off the machine."]],
+  specs:[["Type","Engine parts"],["Size","Handheld to medium"],["Quantity","Small set"],["Final step","Checked and packed"]]},
+ {id:"engine-bracket",cls:"",cap:"engine",title:"Engine Bracket — Checked as It Prints",img:"assets/small_printer.webp",alt:"A printed engine bracket being checked with calipers at the printer",
+  line:"A sturdy bracket coming off the printer, calipers already on it.",
+  intro:"A replacement engine bracket mid-job: printed, then measured before it ever leaves the bench.",
+  lede:"Brackets are unglamorous and essential — when one breaks, the thing it holds doesn't work. This one was printed to the measured dimensions of the original and checked with calipers as it came off the machine, so the holes land where the bolts are.",
+  points:[["Measured from the original","Dimensions taken from the customer's part, not estimated."],["Checked during the job","Caliper checks while there's still time to adjust."],["Made to be bolted on","Holes and faces finished so it fits straight onto the engine."]],
+  specs:[["Type","Replacement / engine part"],["Size","Handheld"],["Quantity","One, plus a spare"],["Final step","Measured, cleaned, ready"]]},
+ {id:"shop-fixtures",cls:"",cap:"tooling",title:"Jigs, Fixtures & Bench Helpers",img:"assets/small_shop.webp",alt:"Printers, filament shelves and bins of finished jigs and small parts in the shop",
+  line:"The shop itself runs on printed helpers — bins, holders, guides, and fixtures.",
+  intro:"A look at our own shelves: the same kind of jigs, holders, and fixtures we print for customers, in daily use here.",
+  lede:"We use what we sell. The bins, clamps, holders, and guides on our shelves are printed parts, made for our bench and our tools. Customer fixture jobs get the same treatment: designed around the job, printed, tried, and adjusted until the work goes easier.",
+  points:[["Designed around the job","Fixtures shaped for a specific part, tool, or step."],["Tried on the bench","If it doesn't make the job easier here, it gets adjusted."],["Easy to repeat","Matching sets for other benches or shops print from the same file."]],
+  specs:[["Type","Tooling / fixtures"],["Size","Handheld"],["Quantity","One to a full set"],["Final step","In daily use"]]}
+];
+function byId(id){return document.getElementById(id);}
+function capById(id){for(var i=0;i<CAPS.length;i++)if(CAPS[i].id===id)return CAPS[i];return CAPS[0];}
+function pieceById(id){for(var i=0;i<PIECES.length;i++)if(PIECES[i].id===id)return PIECES[i];return PIECES[0];}
+function tileHTML(c){return '<a class="tile" href="#/capability/'+c.id+'"><figure><img src="'+c.img+'" alt="'+c.alt+'" loading="lazy" /></figure><div class="tile-body"><span class="tile-num">'+c.num+'</span><h3>'+c.title+'</h3><p>'+c.short+'</p><span class="go">Open Page →</span></div></a>';}
+byId("homeTiles").innerHTML=CAPS.map(tileHTML).join("");
+byId("capTiles").innerHTML=CAPS.map(tileHTML).join("");
+byId("homeWork").innerHTML=PIECES.map(function(p){return '<a class="tile" href="#/piece/'+p.id+'"><figure><img src="'+p.img+'" alt="'+p.alt+'" loading="lazy" /></figure><div class="tile-body"><h3 style="font-size:17px">'+p.title+'</h3><p>'+p.line+'</p><span class="go">Open Job →</span></div></a>';}).join("");
+byId("workGrid").innerHTML=PIECES.map(function(p){return '<button type="button" class="work-item" data-piece="'+p.id+'" aria-label="Open the page for '+p.title+'"><img src="'+p.img+'" alt="'+p.alt+'" loading="lazy" /><figcaption>'+p.title+'<small>'+p.line+'</small></figcaption></button>';}).join("");
+document.querySelectorAll("[data-piece]").forEach(function(b){b.addEventListener("click",function(){location.hash="#/piece/"+b.getAttribute("data-piece");});});
+function fillDetail(prefix,item){byId(prefix+"Title").textContent=item.title;byId(prefix+"Intro").textContent=item.intro;byId(prefix+"Lede").textContent=item.lede;var img=byId(prefix+"Img");img.src=item.img;img.alt=item.alt;byId(prefix+"List").innerHTML=item.points.map(function(pt){return "<li><b>"+pt[0]+"</b><span>"+pt[1]+"</span></li>";}).join("");byId(prefix+"Specs").innerHTML=item.specs.map(function(s){return '<div class="spec-row"><span>'+s[0]+"</span><b>"+s[1]+"</b></div>";}).join("");}
+var VIEWS=["home","capabilities","capability","work","piece","process","about","quote"];
+var NAVMAP={home:"home",capabilities:"capabilities",capability:"capabilities",work:"work",piece:"work",process:"process",about:"about",quote:"quote"};
+function route(){var hash=(location.hash||"#/home").replace(/^#\//,"");var parts=hash.split("/");var name=parts[0]||"home";var arg=parts[1]||"";if(VIEWS.indexOf(name)===-1)name="home";if(name==="capability"){var c=capById(arg);byId("capKicker").textContent="Capability "+c.num+" — Capabilities";fillDetail("cap",c);}if(name==="piece"){var p=pieceById(arg);byId("pieceKicker").textContent="The Work — Job Notes";fillDetail("piece",p);var cl=byId("pieceCapLink");cl.href="#/capability/"+p.cap;cl.textContent="See the Capability Behind It — "+capById(p.cap).title;}VIEWS.forEach(function(v){byId("view-"+v).classList.toggle("active",v===name);});document.querySelectorAll("[data-nav]").forEach(function(a){a.classList.toggle("on",a.getAttribute("data-nav")===NAVMAP[name]);});window.scrollTo(0,0);armReveals();}
+window.addEventListener("hashchange",route);
+var io=null;
+function armReveals(){var items=document.querySelectorAll(".view.active .reveal:not(.in)");if(window.matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window)){items.forEach(function(el){el.classList.add("in");});return;}if(io)io.disconnect();io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:0.05});items.forEach(function(el){io.observe(el);});setTimeout(function(){items.forEach(function(el){el.classList.add("in");});},1500);}
+var form=byId("quoteForm"),thanks=byId("quoteThanks"),summary=byId("configSummary");
+var fType=byId("f-type"),fSize=byId("f-size"),fFinish=byId("f-finish"),fQty=byId("f-qty");
+function updateSummary(){var parts=[];if(fType.value)parts.push(fType.value);if(fSize.value)parts.push(fSize.value.toLowerCase());if(fFinish.value)parts.push(fFinish.value.toLowerCase()+" finish");if(fQty.value)parts.push(fQty.value.toLowerCase());summary.textContent=parts.length?("Your job: "+parts.join(" · ")+". Add a few details below and send — we'll price it and timeline it ourselves."):"Pick a part type, size, and finish — your summary builds here as you go.";}
+[fType,fSize,fFinish,fQty].forEach(function(el){el.addEventListener("change",updateSummary);});
+form.addEventListener("submit",function(e){e.preventDefault();if(!form.checkValidity()){form.reportValidity();return;}form.style.display="none";thanks.classList.add("show");thanks.scrollIntoView({behavior:"smooth",block:"center"});});
+try{if("scrollRestoration" in history)history.scrollRestoration="manual";}catch(e){}
+function landOnFrontDoor(){if(location.hash!=="#/home"){try{history.replaceState(null,"","#/home");}catch(e){try{location.hash="#/home";}catch(e2){}}}route();window.scrollTo(0,0);}
+window.addEventListener("pageshow",function(e){if(e.persisted)landOnFrontDoor();});
+landOnFrontDoor();
+})();
+</script>
+</body>
+</html>
